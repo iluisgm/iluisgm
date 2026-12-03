@@ -18,7 +18,8 @@ Based in Santo Domingo, Dominican Republic. I work in English, Spanish and Itali
 
 #### Featured: ymir-household
 
-[![ymir-household: the Financial dashboard in its three skins, shown with sample data](https://github.com/iluisgm/ymir-household/raw/main/docs/images/hero-three-skins.png)](https://github.com/iluisgm/ymir-household)
+<a href="https://github.com/iluisgm/ymir-household"><img src="https://github.com/iluisgm/ymir-household/raw/main/docs/images/editorial-light-resumen.png" width="49%" alt="ymir-household dashboard, Editorial skin, light theme, sample data"></a>
+<a href="https://github.com/iluisgm/ymir-household"><img src="https://github.com/iluisgm/ymir-household/raw/main/docs/images/pastel-dark-resumen.png" width="49%" alt="ymir-household dashboard, Pastel skin, dark theme, sample data"></a>
 
 The dashboard of the finance system I run at home with AI agents, in its three skins, each with a light and a
 dark theme. Shown with a made-up sample year; the repo has the full gallery.
@@ -36,8 +37,8 @@ dark theme. Shown with a made-up sample year; the repo has the full gallery.
 #### Private work (no public code)
 
 - **NT8 Agent Bridge.** An MCP server that lets Claude read charts, draw levels, set alerts and draft
-  trade plans inside NinjaTrader 8. A person arms every order, and for now it runs on simulation
-  accounts only. About 40 tools, contract tests and CI on every push.
+  trade plans inside NinjaTrader 8. The default profile has no tool that sends an order, every order check
+  runs in C# inside NinjaTrader, and it is tested on Sim accounts. 3,107 automated tests and CI on every push.
 
 #### What I work with
 
