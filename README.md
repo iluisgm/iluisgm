@@ -24,12 +24,10 @@ Based in Santo Domingo, Dominican Republic. I work in English, Spanish and Itali
 | [AdvancedRiskReward](https://github.com/iluisgm/AdvancedRiskReward) | NinjaTrader 8 tool that turns a risk/reward box drawn on the chart into sized orders with OCO brackets and trailing stops, plus its own Chart Trader panel. | C#, NinjaScript, WPF |
 | [StreamingHub](https://github.com/iluisgm/StreamingHub) | Desktop app that records Twitch, Kick and YouTube streams on its own, through a local relay with parallel downloads, a REST control API and browser extensions. | Python, JavaScript |
 | [MarketAssistant-TLGRAM](https://github.com/iluisgm/MarketAssistant-TLGRAM) | Telegram bot that watches MES and MNQ futures and alerts when price reaches a pivot level. | Python |
+| [ymir-household](https://github.com/iluisgm/ymir-household) | A household finance system run by AI agents. It reads bank charge emails by fixed rules, accepts a card statement only when its balances add up, reconciles it against an Excel ledger, and writes nothing until a person approves. A clean copy of the one I run at home, with a sample household and 490 tests. | Python, React, Excel automation |
 
 #### Private work (no public code)
 
-- **Ymir.** A finance pipeline run by AI agents. It reads bank charge emails by fixed rules, accepts a
-  card statement only when its balances add up, reconciles it against an Excel ledger row by row, and
-  writes nothing until a person approves. 350+ automated tests.
 - **NT8 Agent Bridge.** An MCP server that lets Claude read charts, draw levels, set alerts and draft
   trade plans inside NinjaTrader 8. A person arms every order, and for now it runs on simulation
   accounts only. About 40 tools, contract tests and CI on every push.
