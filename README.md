@@ -21,8 +21,8 @@ Based in Santo Domingo, Dominican Republic. I work in English, Spanish and Itali
 <a href="https://github.com/iluisgm/ymir-household"><img src="https://github.com/iluisgm/ymir-household/raw/main/docs/images/editorial-light-resumen.png" width="49%" alt="ymir-household dashboard, Editorial skin, light theme, sample data"></a>
 <a href="https://github.com/iluisgm/ymir-household"><img src="https://github.com/iluisgm/ymir-household/raw/main/docs/images/pastel-dark-resumen.png" width="49%" alt="ymir-household dashboard, Pastel skin, dark theme, sample data"></a>
 
-The dashboard of the finance system I run at home with AI agents, in its three skins, each with a light and a
-dark theme. Shown with a made-up sample year; the repo has the full gallery.
+The dashboard of the finance system I run at home with AI agents. Two of its three skins are shown here, and each
+one has a light and a dark theme. The data is a made-up sample year; the repo has the full gallery.
 
 #### Public projects
 
