@@ -16,6 +16,13 @@ Based in Santo Domingo, Dominican Republic. I work in English, Spanish and Itali
 
 ---
 
+#### Featured: ymir-household
+
+[![ymir-household: the Financial dashboard in its three skins, shown with sample data](https://github.com/iluisgm/ymir-household/raw/main/docs/images/hero-three-skins.png)](https://github.com/iluisgm/ymir-household)
+
+The dashboard of the finance system I run at home with AI agents, in its three skins, each with a light and a
+dark theme. Shown with a made-up sample year; the repo has the full gallery.
+
 #### Public projects
 
 | Project | What it is | Stack |
