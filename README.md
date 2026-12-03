@@ -28,17 +28,12 @@ one has a light and a dark theme. The data is a made-up sample year; the repo ha
 
 | Project | What it is | Stack |
 |---|---|---|
+| [NinjaTrader-8-MCP-Server-Advanced](https://github.com/iluisgm/NinjaTrader-8-MCP-Server-Advanced) | My largest project. An MCP server and C# AddOn that let Claude read charts, draw levels, set alerts and draft trade plans inside NinjaTrader 8. The default profile has no tool that sends an order, every order check runs in C# inside NinjaTrader, and it is tested on Sim accounts. 3,107 automated tests and CI on every push. | C#, TypeScript, MCP |
 | [microterminal-manager](https://github.com/iluisgm/microterminal-manager) | One tray app for the dev servers, bots and workers running on a Windows PC. A service only shows as running once its port is really listening, and it stops with a real Ctrl+C. Self-test suite and CI. | Python, PySide6 |
 | [AdvancedRiskReward](https://github.com/iluisgm/AdvancedRiskReward) | NinjaTrader 8 tool that turns a risk/reward box drawn on the chart into sized orders with OCO brackets and trailing stops, plus its own Chart Trader panel. | C#, NinjaScript, WPF |
 | [StreamingHub](https://github.com/iluisgm/StreamingHub) | Desktop app that records Twitch, Kick and YouTube streams on its own, through a local relay with parallel downloads, a REST control API and browser extensions. | Python, JavaScript |
 | [MarketAssistant-TLGRAM](https://github.com/iluisgm/MarketAssistant-TLGRAM) | Telegram bot that watches MES and MNQ futures and alerts when price reaches a pivot level. | Python |
 | [ymir-household](https://github.com/iluisgm/ymir-household) | A household finance system run by AI agents. It reads bank charge emails by fixed rules, accepts a card statement only when its balances add up, reconciles it against an Excel ledger, and writes nothing until a person approves. A clean copy of the one I run at home, with a sample household and 490 tests. | Python, React, Excel automation |
-
-#### Private work (no public code)
-
-- **NT8 Agent Bridge.** An MCP server that lets Claude read charts, draw levels, set alerts and draft
-  trade plans inside NinjaTrader 8. The default profile has no tool that sends an order, every order check
-  runs in C# inside NinjaTrader, and it is tested on Sim accounts. 3,107 automated tests and CI on every push.
 
 #### What I work with
 
